@@ -10,9 +10,11 @@
 > | `AisRock-PocketAIS-3db05f-Dirty-20261013.img.gz` | AisRock 20261013, SD card image |
 > | `AisRock-PocketAIS-3db05f-Dirty-20261013_EMMC_update.img.gz` | AisRock 20261013, eMMC update image |
 > | `retrohandle_toolchain_20261016.tar.zst.part-00`, `.part-01` | This toolchain, v1.0 |
+> | `AISLPC_Upgrade_the_EmuELEC_System_Tools.zip` | Windows flashing tools for the eMMC update images: Rockchip driver installer and RKDevTool |
 >
 > The firmware comes from AISLPC's [download center](https://aislpc.com/pages/download-center?device=pocket-ais),
-> the toolchain from the upstream [v1.0 release](https://github.com/gamely-code/retrohandle_toolchain/releases/tag/v1.0).
+> the toolchain from the upstream [v1.0 release](https://github.com/gamely-code/retrohandle_toolchain/releases/tag/v1.0),
+> the flashing tools from AISLPC's [upgrade guide](https://aislpc.com/blogs/handheld-console-guide/aislpc-emuelec-system-upgrade-guide).
 > `SHA256SUMS` in the release covers every file. Everything below is upstream's README.
 
 **The official cross-compilation toolchain for building native Linux applications on [PocketAIS](https://www.aislpc.com).**
